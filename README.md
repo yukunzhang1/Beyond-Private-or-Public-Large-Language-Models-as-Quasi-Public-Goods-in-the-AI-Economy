@@ -1,0 +1,2 @@
+# Beyond-Private-or-Public-Large-Language-Models-as-Quasi-Public-Goods-in-the-AI-Economy
+This paper considers large language models (LLMs) as hybrid public goods in digital infrastructure. By constructing a comprehensive theoretical frame- work and mathematical model, we quantify the non-rivalry, partial excludability, and positive externalities of LLMs. By comparing open-source and closed-source development paths
